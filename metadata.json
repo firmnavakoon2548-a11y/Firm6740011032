@@ -1,0 +1,6 @@
+{
+  "name": "Expo Go SDK 54 Architecture Lab",
+  "description": "Interactive learning workspace, device emulator, component lab, API debugger, and database visualizer for Expo Go SDK 54 and React Native structural architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
